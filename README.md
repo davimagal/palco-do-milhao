@@ -1,4 +1,4 @@
-# Palco do Milhão
+# Show da Promoção
 
 Quiz em português com 16 rodadas, quatro alternativas por pergunta e prêmios fictícios de até R$ 1 milhão.
 
